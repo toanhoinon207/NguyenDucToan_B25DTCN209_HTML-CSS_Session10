@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Session19_BTVN07</title>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    </head>
+    <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body{
+                font-family: 'Montserrat', sans-serif;
+                color: #333;
+            }
+            .hero{
+                height: 70vh;
+                background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                            url("./image.png") center/cover no-repeat;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                color: #fff;
+            }
+            .hero h1{
+                font-family: 'Playfair Display', serif;
+                font-size: 52px;
+                margin-bottom: 16px;
+            }
+            .hero p{
+                font-size: 18px;
+                max-width: 600px;
+                margin: auto;
+            }
+            section{
+                padding: 80px 10%;
+            }
+            .section-title{
+                text-align: center;
+                font-family: 'Playfair Display', serif;
+                font-size: 36px;
+                margin-bottom: 40px;
+            }
+            .gallery{
+                display:flex;
+                flex-wrap:wrap;
+                gap:24px;
+                justify-content:center;
+            }
+            .gallery-card{
+                width:calc(25% - 24px);
+                min-width:250px;
+                height:260px;
+                position:relative;
+                border-radius:18px;
+                overflow:hidden;
+                box-shadow:0 12px 30px rgba(0,0,0,.15);
+            }
+            .gallery-card img{
+                width:100%;
+                height:100%;
+                object-fit:cover;
+            }
+            .gallery-card::after{
+                content:"";
+                position:absolute;
+                inset:0;
+                background:linear-gradient(to top, rgba(0,0,0,.75), rgba(0,0,0,.1));
+            }
+            .gallery-text{
+                position:absolute;
+                bottom:20px;
+                left:20px;
+                right:20px;
+                color:#fff;
+                z-index:1;
+            }
+            .gallery-text h3{
+                font-family:'Playfair Display', serif;
+                font-size:22px;
+                margin-bottom:6px;
+            }
+            .gallery-text p{
+                font-size:14px;
+                opacity:.9;
+            }
+            .reservation {
+                background-color: #111;
+                color: #fff;
+            }
+            .reservation-form {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+                max-width: 900px;
+                margin: auto;
+            }
+            .reservation-form input{
+                flex: 1 1 calc(50% - 20px);
+                padding: 14px;
+                border: none;
+                border-radius: 4px;
+                font-size: 15px;
+            }
+            .reservation-form input[type="number"] {
+                flex: 1 1 100%;
+            }
+            .reservation-form button{
+                padding: 15px;
+                width: 100%;
+                background-color: #c8a165;
+                color: #111;
+                border: none;
+                font-size: 16px;
+                font-weight: 500;
+                cursor: pointer;
+                border-radius: 4px;
+            }
+            .reservation-form button:hover{
+                background-color: #b08d54;
+            }
+            footer {
+                background-color: #000;
+                color: #aaa;
+                text-align: center;
+                padding: 20px;
+                font-size: 14px;
+            }
+            @media (max-width: 768px) {
+                .gallery img {
+                    width: 100%;
+                }
+                .reservation-form input {
+                    flex: 1 1 100%;
+                }
+                .hero h1{
+                    font-size: 38px;
+                }
+            }
+        </style>
+    <body>
+        <div class="hero">
+            <div>
+                <h1>Đặt Bàn Tại La Belle Époque</h1>
+                <p>Trải nghiệm không gian Fine Dining sang trọng và dịch vụ hoàn hảo.</p>
+            </div>
+        </div>
+        <section>
+        <div class="gallery">
+            <div class="gallery-card">
+                <img src="./image (1).jpg">
+                <div class="gallery-text">
+                    <h3>Không Gian Chính</h3>
+                    <p>Sang trọng với ánh sáng ấm áp</p>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="./image (2).jpg">
+                <div class="gallery-text">
+                    <h3>Bàn Tiệc Tinh Tế</h3>
+                    <p>Bố trí hoàn hảo cho sự kiện cao cấp</p>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="./image (3).jpg">
+                <div class="gallery-text">
+                    <h3>Món Ăn Nghệ Thuật</h3>
+                    <p>Plating đỉnh cao từ đầu bếp</p>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="./image (4).png">
+                <div class="gallery-text">
+                    <h3>Món Chính Cao Cấp</h3>
+                    <p>Nguyên liệu tươi và sáng tạo</p>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="./image (5).jpg">
+                <div class="gallery-text">
+                    <h3>Bàn Ăn Lãng Mạn</h3>
+                    <p>Nến, hoa và không khí riêng tư</p>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="./image (6).jpg">
+                <div class="gallery-text">
+                    <h3>Bếp Mở Hiện Đại</h3>
+                    <p>Xem đầu bếp chế biến trực tiếp</p>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="./image (7).jpg">
+                <div class="gallery-text">
+                    <h3>Món Tráng Miệng Tinh Tế</h3>
+                    <p>Edible flowers & plating nghệ thuật</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <section class="reservation">
+            <h2 class="section-title">Đặt Bàn</h2>
+            <form class="reservation-form">
+                <input type="text" placeholder="Họ và tên" required>
+                <input type="tel" placeholder="Số điện thoại" required>
+                <input type="email" placeholder="Email">
+                <input type="date" required>
+                <input type="time" required>
+                <input type="number" placeholder="Số khách" min="1" required>
+                <button type="submit">Xác Nhận Đặt Bàn</button>
+            </form>
+        </section>
+        <footer>
+            <p>© 2026 Fine Dining Restaurant. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

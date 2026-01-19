@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session10_BTVN08</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    </head>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+        body{
+            font-family:Montserrat,sans-serif;
+            color:#222;
+            background:#faf9f6;
+            line-height:1.6;
+        }
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 8%;
+            background:#000;
+            color:#fff;
+        }
+        header h1{
+            font-family:"Playfair Display",serif;
+            font-size:28px;
+        }
+        nav a{
+            color:#fff;
+            text-decoration:none;
+            margin-left:24px;
+            font-size:15px;
+        }
+        nav a:hover{color:#c8a165}
+        .hero{
+            height:70vh;
+            background:
+            linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+            url("./bg.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:#fff;
+            padding:0 10%;
+        }
+        .hero h2{
+            font-family:"Playfair Display",serif;
+            font-size:48px;
+            margin-bottom:20px;
+        }
+        .hero p{
+            font-size:18px;
+            max-width:700px;
+            margin:auto;
+        }
+        .hero button{
+            border-radius: 50px;
+            margin-top: 30px;
+            padding: 14px 32px;
+            border: none;
+            background: #D4AF37;
+            font-size: 16px;
+            color: white;
+            cursor: pointer;
+        }
+        .hero button:hover{
+            background: #b08d54
+        }
+        section{
+            padding:80px 8%
+        }
+        .section-title{
+            text-align:center;
+            font-family:"Playfair Display",serif;
+            font-size:36px;
+            margin-bottom:50px;
+        }
+        .menu-list{
+            display:flex;
+            flex-wrap:wrap;
+            gap:30px;
+            justify-content:center;
+        }
+        .menu-item{
+            background:#fff;
+            width:260px;
+            padding:24px;
+            border-radius:12px;
+            box-shadow:0 10px 25px rgba(0,0,0,.1);
+            text-align:center;
+        }
+        .menu-item h3{
+            font-family:"Playfair Display",serif;
+            margin-bottom:12px;
+        }
+        .menu-item span{
+            color:#c8a165;
+            font-weight:500;
+            font-size:18px;
+        }
+        .about{
+            background: #111;
+            color: #D4AF37;
+        }
+        .about p{
+            color: white;
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        footer{
+            background: #000;
+            color: #888888;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+        @media(max-width:768px){
+            header{flex-direction:column}
+            nav{margin-top:12px}
+            .hero h2{font-size:36px}
+        }
+    </style>
+    <body>
+    <header>
+        <h1>Gourmet</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <div class="hero">
+        <div>
+            <h2>Trải Nghiệm Ẩm Thực Đỉnh Cao</h2>
+            <p>
+                Những món ăn tinh tế được chế biến từ nguyên liệu tươi ngon nhất,
+                mang đến hương vị khó quên cho thực khách.
+            </p>
+            <button>Khám Phá Menu</button>
+        </div>
+    </div>
+    <section>
+        <div class="menu-list">
+            <div class="menu-item">
+                <h3>Seared Foie Gras</h3>
+                <span>580.000 ₫</span>
+            </div>
+            <div class="menu-item">
+                <h3>Classic Beef Wellington</h3>
+                <span>1.200.000 ₫</span>
+            </div>
+            <div class="menu-item">
+                <h3>Lobster Thermidor</h3>
+                <span>950.000 ₫</span>
+            </div>
+            <div class="menu-item">
+                <h3>Grilled Lamb Chops</h3>
+                <span>780.000 ₫</span>
+            </div>
+        </div>
+    </section>
+    <section class="about">
+        <h2 class="section-title">Về Chúng Tôi</h2>
+        <p>
+            Nhà hàng Gourmet là nơi hội tụ của nghệ thuật ẩm thực và sự tinh tế.
+            Với đội ngũ đầu bếp giàu kinh nghiệm và niềm đam mê bất tận,
+            chúng tôi mang đến những món ăn không chỉ ngon miệng mà còn là
+            một trải nghiệm thị giác và cảm xúc đáng nhớ.
+        </p>
+    </section>
+    <footer>
+        <p>© 2025 Nhà Hàng Gourmet. Tất cả quyền được bảo lưu.</p>
+    </footer>
+    </body>
+</html>

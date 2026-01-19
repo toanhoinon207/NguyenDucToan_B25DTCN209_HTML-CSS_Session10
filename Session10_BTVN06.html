@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gourmet Insights</title>
+    </head>
+    <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            body{
+                background-color: #faf7f2;
+                color: #222;
+            }
+            header{
+                background-color: #1f1f1f;
+                color: #fff;
+                padding: 16px 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            header h1{
+                font-size: 20px;
+            }
+            nav a{
+                color: #fff;
+                text-decoration: none;
+                margin-left: 20px;
+                font-size: 14px;
+            }
+            nav a:hover{
+                text-decoration: underline;
+            }
+            main{
+                max-width: 900px;
+                margin: 50px auto;
+                padding: 0 20px;
+            }
+            .section-title{
+                text-align: center;
+                font-size: 22px;
+                margin-bottom: 30px;
+                font-weight: bold;
+            }
+            .featured-card{
+                background: #fff;
+                border-radius: 10px;
+                box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+                padding: 20px;
+                text-align: center;
+                max-width: 520px;
+                margin: 0 auto 60px;
+            }
+            .featured-card img{
+                width: 100%;
+                border-radius: 8px;
+                object-fit: cover;
+            }
+            .featured-card h3{
+                margin: 20px 0 10px;
+                font-size: 20px;
+            }
+            .featured-card p{
+                font-size: 14px;
+                color: #555;
+                line-height: 1.6;
+            }
+            .read-more{
+                display: inline-block;
+                margin-top: 12px;
+                color: #d39b2a;
+                text-decoration: none;
+                font-size: 14px;
+            }
+            .read-more:hover{
+                text-decoration: underline;
+            }
+            .post-list{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+            .post-item{
+                background: #fff;
+                padding: 18px 22px;
+                border-radius: 8px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            }
+            .post-item h4{
+                font-size: 16px;
+                margin-bottom: 6px;
+            }
+            .post-item p{
+                font-size: 13px;
+                color: #555;
+            }
+            footer{
+                background-color: #1f1f1f;
+                color: #fff;
+                text-align: center;
+                padding: 18px;
+                margin-top: 80px;
+                font-size: 13px;
+            }
+        </style>
+    <body>
+        <header>
+            <h1>Gourmet Insights</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Posts</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <h2 class="section-title">Bài Viết Nổi Bật</h2>
+            <div class="featured-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="Fine Dining">
+                <h3>Nghệ Thuật Plating Trong Fine Dining</h3>
+                <p>
+                    Khám phá cách các đầu bếp hàng đầu biến món ăn thành tác phẩm nghệ thuật,
+                    từ kỹ thuật cơ bản đến sáng tạo đỉnh cao.
+                </p>
+                <a href="#" class="read-more">Đọc thêm →</a>
+            </div>
+            <h2 class="section-title">Các Bài Viết Khác</h2>
+            <div class="post-list">
+                <div class="post-item">
+                    <h4>Bí Quyết Chọn Nguyên Liệu Cao Cấp</h4>
+                    <p>
+                        Từ Wagyu Nhật Bản đến hải sản tươi sống,
+                        học cách chọn nguyên liệu để tạo nên món ăn hoàn hảo.
+                    </p>
+                </div>
+                <div class="post-item">
+                    <h4>Xu Hướng Ẩm Thực 2025</h4>
+                    <p>
+                        Những phong cách plating mới và nguyên liệu đang lên ngôi
+                        trong thế giới Fine Dining.
+                    </p>
+                </div>
+                <div class="post-item">
+                    <h4>Hành Trình Của Một Đầu Bếp Michelin</h4>
+                    <p>
+                        Chia sẻ từ đầu bếp từng đạt sao Michelin
+                        về đam mê và thử thách trong bếp.
+                    </p>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>© 2025 Gourmet Insights. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <title>Session10_BTVN05
+            
+        </title>
+        <style>
+            body{
+                font-family: Arial, sans-serif;
+                background: #f6f6f6;
+                margin: 0;
+                padding: 40px 0;
+            }
+            h2{
+                text-align: center;
+                margin-bottom: 30px;
+            }
+            .container {
+                max-width: 1200px;
+                margin-left: 250px;
+            }
+            .row{
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+                margin-bottom: 20px;
+            }
+            .food-card {
+                background: #fff;
+                border-radius: 16px;
+                overflow: hidden;
+                box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+                transition: transform 0.25s ease, box-shadow 0.25s ease;
+            }
+            .food-card:hover{
+                transform: translateY(-6px);
+                box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+            }
+            .food-card img{
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+            .food-info{
+                padding: 16px;
+                text-align: center;
+            }
+            .food-info h3{
+                margin: 0;
+                font-size: 16px;
+            }
+            .food-info p{
+                margin-top: 6px;
+                color: #d35400;
+                font-weight: bold;
+            }
+            .big{
+                width: 500px;
+                height: 400px
+            }
+            .small{
+                width: 240px;
+                height: 400px;
+            }
+            .medium{
+                width: 500px;
+                height: 340px
+            }
+            .big img{
+                height: 320px;
+            }
+            .small img{
+                height: 320px;
+            }
+            .medium img{
+                height: 260px;
+            }
+            @media (max-width: 992px){
+                .big, .small{
+                    flex: 0 0 100%;
+                }
+                .medium{
+                    flex: 0 0 100%;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Món Nổi Bật Hôm Nay</h2>
+        <div class="container">
+            <div class="row">
+                <div class="food-card big">
+                    <img src="./grilledwagyubeeftenderloin.jpg" alt="Grilled Wagyu Beef Tenderloin">
+                    <div class="food-info">
+                        <h3>Grilled Wagyu Beef Tenderloin</h3>
+                        <p>1.200.000 đ</p>
+                    </div>
+                </div>
+                <div class="food-card small">
+                    <img src="./searedscallops.jpg" alt="Seared Scallops">
+                    <div class="food-info">
+                        <h3>Seared Scallops</h3>
+                        <p>320.000 đ</p>
+                    </div>
+                </div>
+                <div class="food-card small">
+                    <img src="./truffledeviledeggs.jpg" alt="Truffle Deviled Eggs">
+                    <div class="food-info">
+                        <h3>Truffle Deviled Eggs</h3>
+                        <p>180.000 đ</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="food-card medium">
+                    <img src="./lobsterbisque.jpg" alt="Lobster Bisque">
+                    <div class="food-info">
+                        <h3>Lobster Bisque</h3>
+                        <p>420.000 đ</p>
+                    </div>
+                </div>
+                <div class="food-card medium">
+                    <img src="./pan-searedfoiegras.jpg" alt="Pan-Seared Foie Gras">
+                    <div class="food-info">
+                        <h3>Pan-Seared Foie Gras</h3>
+                        <p>580.000 đ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
